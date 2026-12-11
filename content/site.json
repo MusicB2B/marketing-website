@@ -255,41 +255,6 @@
       ]
     },
     {
-      "id": "features",
-      "type": "features",
-      "visible": true,
-      "style": {
-        "align": "left",
-        "scale": "md",
-        "theme": "light"
-      },
-      "fields": {
-        "eyebrow": "",
-        "heading": "",
-        "subheading": ""
-      },
-      "items": [
-        {
-          "id": "ijrh2eh8",
-          "icon": "spark",
-          "title": "Team",
-          "body": "Our team's background spans global roles at a major streaming platform and a global luxury brand, Techstars, artist management, and audio algorithmic research."
-        },
-        {
-          "id": "i226vgjo",
-          "icon": "sliders",
-          "title": "How We Work",
-          "body": "Fanbased operates on subscription access for brands and agencies, with commission on facilitated partnerships."
-        },
-        {
-          "id": "ijcu236n",
-          "icon": "globe",
-          "title": "Partners",
-          "body": "Our industry research partners include some of the world's leading music companies and agencies."
-        }
-      ]
-    },
-    {
       "id": "data",
       "type": "dataSources",
       "visible": true,
@@ -323,6 +288,41 @@
         {
           "id": "s5",
           "label": "Career analytics"
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "type": "features",
+      "visible": true,
+      "style": {
+        "align": "left",
+        "scale": "md",
+        "theme": "light"
+      },
+      "fields": {
+        "eyebrow": "",
+        "heading": "",
+        "subheading": ""
+      },
+      "items": [
+        {
+          "id": "ijrh2eh8",
+          "icon": "spark",
+          "title": "Team",
+          "body": "Our team's background spans global roles at a major streaming platform and a global luxury brand, Techstars, artist management, and audio algorithmic research."
+        },
+        {
+          "id": "i226vgjo",
+          "icon": "sliders",
+          "title": "How We Work",
+          "body": "Fanbased operates on subscription access for brands and agencies, with commission on facilitated partnerships."
+        },
+        {
+          "id": "ijcu236n",
+          "icon": "globe",
+          "title": "Partners",
+          "body": "Our industry research partners include some of the world's leading music companies and agencies."
         }
       ]
     },
