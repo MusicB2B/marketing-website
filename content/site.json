@@ -257,53 +257,35 @@
     {
       "id": "features",
       "type": "features",
-      "visible": false,
+      "visible": true,
       "style": {
         "align": "left",
         "scale": "md",
         "theme": "light"
       },
       "fields": {
-        "eyebrow": "The matching engine",
-        "heading": "Partnerships backed by data, not hunches.",
-        "subheading": "Every recommendation shows its working."
+        "eyebrow": "",
+        "heading": "",
+        "subheading": ""
       },
       "items": [
         {
-          "id": "f1",
-          "icon": "overlap",
-          "title": "Audience compatibility",
-          "body": "A single score for how well a brand's customers and an artist's listeners actually overlap."
+          "id": "ijrh2eh8",
+          "icon": "spark",
+          "title": "Team",
+          "body": "Our team's background spans global roles at a major streaming platform and a global luxury brand, Techstars, artist management, and audio algorithmic research."
         },
         {
-          "id": "f2",
-          "icon": "tag",
-          "title": "Brand & artist signals",
-          "body": "See the tags driving a match: wellness culture, indie lifestyle, low-sugar beverage, taste-led audience."
-        },
-        {
-          "id": "f3",
+          "id": "i226vgjo",
           "icon": "sliders",
-          "title": "Vibe alignment",
-          "body": "Compare campaign tone against artist tone across energetic, elegant, bold, urban and global."
+          "title": "How We Work",
+          "body": "Fanbased operates on subscription access for brands and agencies, with commission on facilitated partnerships."
         },
         {
-          "id": "f4",
-          "icon": "ranked",
-          "title": "Ranked matches",
-          "body": "A ten-deep shortlist with match scores, demographic splits and regional strength on every row."
-        },
-        {
-          "id": "f5",
+          "id": "ijcu236n",
           "icon": "globe",
-          "title": "Regional reach",
-          "body": "Know which markets a partnership actually lands in before you commit budget."
-        },
-        {
-          "id": "f6",
-          "icon": "exchange",
-          "title": "Built for both sides",
-          "body": "Brands find artists. Artists, managers and labels find brands. Same engine, both directions."
+          "title": "Partners",
+          "body": "Our industry research partners include some of the world's leading music companies and agencies."
         }
       ]
     },
@@ -356,7 +338,7 @@
       "fields": {
         "eyebrow": "Early access",
         "heading": "Find your next partnership.",
-        "subheading": "We're in active development. Leave your details and we'll get you in early.",
+        "subheading": "In private beta with a founding cohort of companies Leave your details and we'll get you in early.",
         "nameLabel": "Name",
         "emailLabel": "Email",
         "submitLabel": "Join the Waitlist",
