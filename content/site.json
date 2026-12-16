@@ -309,14 +309,14 @@
         {
           "id": "ijrh2eh8",
           "icon": "spark",
-          "title": "Team",
-          "body": "Our founding team's background spans global roles at a major music streaming platform and a luxury brand, Techstars alumni, artist management, and audio algorithmic R&D."
+          "title": "Founding Team",
+          "body": "Our background spans global roles at a major music streaming platform and a luxury brand; plus Techstars, artist management, and audio algorithmic R&D."
         },
         {
           "id": "i226vgjo",
           "icon": "sliders",
           "title": "How We Work",
-          "body": "Fanbased operates on subscription access for brands and agencies, with commission on facilitated partnerships."
+          "body": "Fanbased operates on subscription access for brands and agencies, with commission on facilitated brand-artist partnerships."
         },
         {
           "id": "ijcu236n",
@@ -338,7 +338,7 @@
       "fields": {
         "eyebrow": "Early access",
         "heading": "Find your next partnership.",
-        "subheading": "In private beta with a founding cohort of companies Leave your details and we'll get you in early.",
+        "subheading": "In private beta with a founding cohort of companies. Leave your details and we'll get you in early.",
         "nameLabel": "Name",
         "emailLabel": "Email",
         "submitLabel": "Join the Waitlist",
