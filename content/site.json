@@ -13,7 +13,7 @@
   },
   "footer": {
     "tagline": "Built for artists, managers, labels, ad agencies, and brands.",
-    "copyright": "© 2026 Fanbased. All rights reserved."
+    "copyright": "© 2026 Fanbased. All rights reserved. hello@fanbasedhq.com"
   },
   "sections": [
     {
@@ -235,7 +235,7 @@
         "bodyOne": "Demographic overlap isn't enough if the brand clashes with the artist's identity. ",
         "bodyTwo": "For all brand and product briefs - from lifestyle brands to beverages, from tech companies to fashion collabs - Fanbased evaluates qualitative signals such as vibe, emotional tone, and cultural alignment, and combines these inputs with fan data to create more successful matches.",
         "chartTitle": "Brand vs Artist Vibes",
-        "chartSubtitle": "Real output from the Fanbased matching engine",
+        "chartSubtitle": "Sample output from the Fanbased matching engine",
         "chartLegendCampaign": "Campaign",
         "chartLegendArtist": "Artist"
       },
@@ -310,7 +310,7 @@
           "id": "ijrh2eh8",
           "icon": "spark",
           "title": "Team",
-          "body": "Our team's background spans global roles at a major streaming platform and a global luxury brand, Techstars, artist management, and audio algorithmic research."
+          "body": "Our background spans global roles at a major music streaming platform and a luxury brand, Techstars, artist management, and audio algorithmic R&D."
         },
         {
           "id": "i226vgjo",
@@ -322,7 +322,7 @@
           "id": "ijcu236n",
           "icon": "globe",
           "title": "Partners",
-          "body": "Our industry research partners include some of the world's leading music companies and agencies."
+          "body": "Our music and brand industry research partners include some of the world's leading music companies and agencies."
         }
       ]
     },
